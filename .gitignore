@@ -1,0 +1,8 @@
+node_modules/
+.aitest/
+.env*
+*.log
+*.bak
+*.sqlite
+.DS_Store
+Thumbs.db

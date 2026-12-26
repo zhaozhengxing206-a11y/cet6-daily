@@ -1,0 +1,12 @@
+{
+  "name": "cet6-daily",
+  "version": "1.0.0",
+  "private": true,
+  "description": "六级日课，移动端英语练习册",
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0"
+  }
+}

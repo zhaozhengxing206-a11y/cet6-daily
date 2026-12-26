@@ -1,0 +1,16 @@
+{
+  "name": "六级日课 · 90 天英语练习册",
+  "short_name": "六级日课",
+  "lang": "zh-CN",
+  "description": "每天一小时，学习、听读与复习。",
+  "start_url": "./",
+  "id": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#10151e",
+  "background_color": "#10151e",
+  "icons": [
+    {"src":"./icon192.png","type":"image/png","sizes":"192x192"},
+    {"src":"./icon512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}
+  ]
+}

@@ -1,0 +1,36 @@
+<dialog id="account" aria-labelledby="accountTitle">
+  <div class="accountBody">
+    <div class="row"><h2 id="accountTitle">进度与备份</h2>
+      <button id="closeAccount" type="button" aria-label="关闭进度与备份">×</button></div>
+    <section class="syncBox">
+      <strong id="stateLabel" role="status">本机记录</strong>
+      <p id="syncNumbers"></p>
+      <p class="hint" id="syncDetail">学习记录只保存在当前浏览器。微信和系统浏览器各自保存，换设备或清理缓存前请先备份。</p>
+    </section>
+    <h3>带走学习进度</h3>
+    <p>在微信里推荐用进度码。先点「复制进度码」，再到另一台设备打开本页，粘贴到下方。</p>
+    <div class="actions">
+      <button type="button" class="main" id="copyCode">复制进度码</button>
+      <button type="button" id="exportData">导出文件</button>
+    </div>
+    <div role="status" id="shareTip"></div>
+    <details id="codeResult" hidden>
+      <summary>显示进度码，手动复制</summary>
+      <textarea id="copyArea" aria-label="当前设备的进度码" rows="3" readonly spellcheck="false"></textarea>
+    </details>
+    <p class="hint">进度码和文件含学习记录与笔记，没有加密。请只保存到你信任的位置。</p>
+    <hr>
+    <h3>导入已有记录</h3>
+    <textarea id="incoming" aria-label="粘贴进度码" rows="3" placeholder="在这里粘贴进度码" spellcheck="false" autocapitalize="none" autocomplete="off"></textarea>
+    <div class="actions" id="chooseMethod">
+      <button type="button" id="checkCode">预览进度码</button>
+      <button type="button" id="importData">选择备份文件</button>
+      <input id="backupFile" type="file" accept=".json,application/json" hidden>
+    </div>
+    <div id="importInfo" role="status"></div>
+    <div id="importChoice" hidden>
+      <div class="actions"><button type="button" class="main" id="confirmImport">合并到本机</button><button type="button" id="cancelImport">取消</button></div>
+    </div>
+    <p class="hint">支持电脑旧版导出的学习记录文件。导入会先预览，确认后合并，重复导入不会新增相同词卡。</p>
+  </div>
+</dialog>
